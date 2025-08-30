@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">   <!--- character  encoding ---->
+    <meta name="description" content="Profile page of the user">    <!--- descriptive  seo---->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">    <!--- viewport settings for responsive design  ---->
+    <meta name="author" content="abc">    <!--- author meta tag ---->
+    <meta name="keywords" content="profile, user, information">    <!--- keywords meta tag ---->
+    <meta name="robots" content="index, follow">    <!--- robots meta tag ---->
+    <meta http-equiv="refresh" content="360000">     <!--- refresh under 6 minutes ---->
+    <title>User Profile</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            background-color: #f4f4f9;
+        }
+        h3{
+            text-align: center;
+            color: #333;
+        }
+        form{
+            background: #ccc;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+            max-width: 400px;
+            margin: auto;
+        }
+        label{
+            display: block;
+            margin-top: 10px;
+        }
+        input[type="submit"]{
+            background: #4CAF50;
+            color: #f4f4f9;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+        input[type="submit"]:hover{
+            background: #45a049;
+        }
+        input, select ,textarea{
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        table{
+            width: 80%;
+            margin: 30px auto;
+            border-collapse: collapse;
+            background: #f4f4f9;
+            box-shadow:  0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        th, td{
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th{
+            background: #f4f4f9;
+    
+        
+        }
+
+    </style>
+</head>
+<body>
+    
+    <h3>User Profile</h3>
+
+     <!--- profile form ---->
+     <form>
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your Name">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your Email">
+
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" placeholder="Enter your Age">
+
+        <label for="gender">Gender:</label>
+        <select id="gender" name="gender">
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+            <option value="other">Other</option>
+        </select>
+
+        <label for="bio">Bio:</label>
+        <textarea id="bio" name="bio" placeholder="Tell us about yourself"></textarea>
+
+        <input type="submit" value="Update Profile">
+     </form>
+
+      <!--- Profile Data Table Display---->
+      <table>
+          <tr>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Age</th>
+              <th>Gender</th>
+              <th>Bio</th>
+          </tr>
+          <tr>
+              <td id="profile-name">abcde</td>
+              <td id="profile-email">abcde@example.com</td>
+              <td id="profile-age">30</td>
+              <td id="profile-gender">Male</td>
+              <td id="profile-bio">Lorem ipsum dolor sit amet.</td>
+          </tr>
+          <tr><td id="profile-name">abcde</td>
+              <td id="profile-email">abcde@example.com</td>
+              <td id="profile-age">30</td>
+              <td id="profile-gender">Male</td>
+              <td id="profile-bio">Lorem ipsum dolor sit amet.</td>
+            </tr>
+      </table>
+</body>
+</html>
